@@ -979,7 +979,7 @@ public class StringUtil {
 
   @Contract(pure = true)
   public static @NotNull String capitalizeWithJavaBeanConvention(@NotNull String s) {
-    if (s.length() > 1 && Character.isUpperCase(s.charAt(1))) {
+    if (s.length() > 1 && Character.isUpperCase(s.charAt(0)) && Character.isUpperCase(s.charAt(1))) {
       return s;
     }
     return capitalize(s);
